@@ -1,15 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Hola Git</title>
 </head>
+
 <body>
-    <h1>Hola Git</h1>
-    <h2>Este es un cambio en mi entorno de desarrollo</h2>
-    <div>
-        <h3>Este es otro cambio en el entorno de desarrollo</h3>
+    <!-- font-size ==> text-(tamaño a elegir)// sm , lg, xl, etc -->
+    <h1 class="text-5xl">Hola Git</h1>
+
+    <h2 class="text-2xl text-red-800">Este es un cambio en mi entorno de desarrollo</h2>
+    <!--background => bg -->
+    <!-- padding: 10px; => p-3 (px = laterales, py = top and bottom) // margin: 10px; ==> m-(valor) -->
+
+    <!-- w-full = width: 100%; -->
+     <!-- justify-content: center; justify-center -->
+    <!-- align-items: center; items-center -->
+     <!-- sm: mobile sm , md: tablet , lg:laptop, xl:desktop -->
+     <!-- FIRST MOBILE -->
+     <div class="xl:flex-row flex gap-2 flex-col justify-center items-center bg-blue-800 p-3">
+        <h3 class="flex justify-center items-center w-1/2 text-lg text-white">Este es otro cambio en el entorno de desarrollo</h3>
+        <img class="w-1/2" src="img/logo-tailwind.png" alt="">
     </div>
-</body>
+</body> 
+
 </html>
